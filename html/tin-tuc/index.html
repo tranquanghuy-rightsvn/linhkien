@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cẩm nang linh kiện & Tin tức | MayTrang</title>
+  <link rel="icon" type="image/svg+xml" href="../images/logo-mark.svg" />
+  <link rel="stylesheet" href="../css/fonts.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/tin-tuc.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header__top">
+        <a class="brand" href="../index.html" aria-label="MayTrang — trang chủ">
+          <img src="../images/logo.svg" alt="MayTrang" width="100" height="60" />
+        </a>
+
+        <div class="header__search">
+          <form class="search-form" data-search-form action="../products/">
+        <div class="search-box">
+          <label class="sr-only" for="q-desktop">Tìm kiếm sản phẩm</label>
+          <input id="q-desktop" type="search" name="q" placeholder="Tìm ốc vít, linh kiện, module..." autocomplete="off" />
+          <button class="search-box__btn" type="submit" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+        </div></form>
+        </div>
+
+        <div class="header__actions">
+          <a class="action" href="tel:19002025">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Hotline</span>
+          </a>
+          <a class="action" href="../wishlist/">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span>Yêu thích</span>
+            <span class="action__badge" data-wish-count hidden>0</span>
+          </a>
+          <a class="action" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span>Giỏ hàng</span>
+          </a>
+          <a class="action" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Tài khoản</span>
+          </a>
+        </div>
+
+        <div class="header__mobile-spacer">
+          <a class="header__mobile-btn" href="../wishlist/" aria-label="Yêu thích"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></a>
+          <button class="header__mobile-btn" type="button" data-open-drawer aria-label="Mở menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <div class="nav-item"><a href="../index.html">Trang chủ</a></div>
+        <div class="nav-item has-dropdown">
+          <button type="button" aria-haspopup="true" aria-expanded="false">Sản phẩm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-dropdown"><a href="../products/">Tất cả sản phẩm</a><a href="../products/">Ốc vít & Bu lông</a><a href="../products/">Đai ốc & Vòng đệm</a><a href="../products/">Linh kiện điện tử cơ bản</a><a href="../products/">Cảm biến & Module</a><a href="../products/">Dây điện & Cáp kết nối</a><a href="../products/">Dụng cụ & Đồ nghề</a><a href="../products/">Khác</a></div>
+        </div>
+        <div class="nav-item has-dropdown is-current">
+          <button type="button" aria-haspopup="true" aria-expanded="false">Tin tức <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-dropdown"><a href="../tin-tuc/">Tất cả bài viết</a><a href="../tin-tuc/">Kiến thức linh kiện</a><a href="../tin-tuc/">Hướng dẫn chọn ốc vít</a><a href="../tin-tuc/">Dự án DIY & Arduino</a><a href="../tin-tuc/">Bảo trì & sửa chữa</a><a href="../tin-tuc/">An toàn điện</a><a href="../tin-tuc/">Sản phẩm & đánh giá</a><a href="../tin-tuc/">Khuyến mãi / Thông báo</a><a href="../tin-tuc/">Tin tức MayTrang</a></div>
+        </div>
+        <div class="nav-item"><a href="../#">Kiểm tra đơn hàng</a></div>
+        <div class="nav-item"><a href="../about/">Về chúng tôi</a></div>
+        <div class="nav-item"><a href="../contact/">Liên hệ</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer__scrim" data-close-drawer></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Menu">
+      <div class="mobile-drawer__head">
+        <img src="../images/logo.svg" alt="MayTrang" width="80" height="48" />
+        <button class="mobile-drawer__close" type="button" data-close-drawer aria-label="Đóng menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <form class="search-form" data-search-form action="../products/">
+        <div class="search-box">
+          <label class="sr-only" for="q-mobile">Tìm kiếm sản phẩm</label>
+          <input id="q-mobile" type="search" name="q" placeholder="Tìm ốc vít, linh kiện, module..." autocomplete="off" />
+          <button class="search-box__btn" type="submit" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+        </div></form>
+      <a class="m-link" href="../index.html">Trang chủ</a>
+      <details>
+        <summary>Sản phẩm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <a href="../products/">Tất cả sản phẩm</a><a href="../products/">Ốc vít & Bu lông</a><a href="../products/">Đai ốc & Vòng đệm</a><a href="../products/">Linh kiện điện tử cơ bản</a><a href="../products/">Cảm biến & Module</a><a href="../products/">Dây điện & Cáp kết nối</a><a href="../products/">Dụng cụ & Đồ nghề</a><a href="../products/">Khác</a>
+      </details>
+      <details>
+        <summary>Tin tức <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <a href="../tin-tuc/">Tất cả bài viết</a><a href="../tin-tuc/">Kiến thức linh kiện</a><a href="../tin-tuc/">Hướng dẫn chọn ốc vít</a><a href="../tin-tuc/">Dự án DIY & Arduino</a><a href="../tin-tuc/">Bảo trì & sửa chữa</a><a href="../tin-tuc/">An toàn điện</a><a href="../tin-tuc/">Sản phẩm & đánh giá</a><a href="../tin-tuc/">Khuyến mãi / Thông báo</a><a href="../tin-tuc/">Tin tức MayTrang</a>
+      </details>
+      <a class="m-link" href="#">Kiểm tra đơn hàng</a>
+      <a class="m-link" href="../about/">Về chúng tôi</a>
+      <a class="m-link" href="../contact/">Liên hệ</a>
+      <a class="m-link" href="../wishlist/">Yêu thích</a>
+    </div>
+  </div>
+
+  <div class="crumb-bar">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Trang chủ</a>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span>
+        <span aria-current="page">Tin tức &amp; Hướng dẫn</span>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <section class="news-hero reveal">
+        <img class="news-hero__bg" src="../images/hardware-workshop-wide.jpg" alt="" width="1200" height="500" />
+        <div class="news-hero__body">
+          <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg> Góc chia sẻ</span>
+          <h1>Cẩm nang linh kiện &amp; kỹ thuật</h1>
+          <p>Tổng hợp kiến thức chọn ốc vít, linh kiện điện tử, dự án DIY Arduino, an toàn điện và kinh nghiệm bảo trì sửa chữa hữu ích.</p>
+        </div>
+      </section>
+
+      
+      <div class="news-tabs" role="tablist" aria-label="Chủ đề bài viết">
+        <button class="news-tab is-active" type="button" role="tab" aria-selected="true">Tất cả</button>
+        <button class="news-tab" type="button" role="tab" aria-selected="false">Kiến thức linh kiện</button>
+        <button class="news-tab" type="button" role="tab" aria-selected="false">Hướng dẫn chọn ốc vít</button>
+        <button class="news-tab" type="button" role="tab" aria-selected="false">Dự án DIY &amp; Arduino</button>
+        <button class="news-tab" type="button" role="tab" aria-selected="false">Bảo trì &amp; sửa chữa</button>
+        <button class="news-tab" type="button" role="tab" aria-selected="false">An toàn điện</button>
+        <button class="news-tab" type="button" role="tab" aria-selected="false">Sản phẩm &amp; đánh giá</button>
+        <button class="news-tab" type="button" role="tab" aria-selected="false">Khuyến mãi / Thông báo</button>
+        <button class="news-tab" type="button" role="tab" aria-selected="false">Tin tức MayTrang</button>
+      </div>
+
+      <section class="news-section">
+        <h2 class="news-section__head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg> Bài viết nổi bật</h2>
+        
+      <article class="feature-post reveal">
+        <div class="feature-post__media">
+          <img src="../images/blog/blog-oc-vit-inox.jpg" alt="" width="640" height="400" />
+        </div>
+        <div class="feature-post__body">
+          <div class="feature-post__meta">
+            <span class="post-card__tag">Hướng dẫn chọn ốc vít</span>
+          </div>
+          <h2>5 tiêu chí chọn ốc vít inox cho ngoài trời</h2>
+          <p>Ốc vít dùng ngoài trời cần chống gỉ tốt, chịu lực và đúng chuẩn ren. Cùng MayTrang tìm hiểu 5 tiêu chí quan trọng khi chọn ốc vít inox...</p>
+          <div class="feature-post__foot">
+            <span class="feature-post__author"><span class="avatar">M</span> MayTrang</span>
+            <a class="btn btn--outline btn--sm" href="#">Đọc ngay <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+      </section>
+
+      <section class="news-section" data-searchable>
+        <div class="news-grid" data-pager>
+          <div data-page-item="1"><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-phan-biet-vit.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-07-15"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 15/07/2026</time>
+                <span class="post-card__tag">Hướng dẫn chọn ốc vít</span>
+              </div>
+              <h3><a href="#">Phân biệt vít gỗ, vít tự khoan và vít máy</a></h3>
+              <p>Mỗi loại vít được thiết kế cho một mục đích riêng. Bài viết giúp bạn phân biệt vít gỗ, vít tự khoan và vít máy để chọn đúng ngay từ đầu...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="1"><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-doc-ma-mau-dien-tro.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-07-10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 10/07/2026</time>
+                <span class="post-card__tag">Kiến thức linh kiện</span>
+              </div>
+              <h3><a href="#">Điện trở là gì? Cách đọc mã màu điện trở chuẩn</a></h3>
+              <p>Đọc mã màu điện trở là kỹ năng cơ bản khi làm mạch điện tử. MayTrang hướng dẫn cách đọc chính xác chỉ trong vài bước đơn giản...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="1"><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-tu-gom-tu-hoa.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-07-05"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 05/07/2026</time>
+                <span class="post-card__tag">Kiến thức linh kiện</span>
+              </div>
+              <h3><a href="#">Tụ gốm và tụ hóa khác nhau thế nào?</a></h3>
+              <p>Tụ gốm và tụ hóa đều là linh kiện quen thuộc nhưng công dụng rất khác nhau. Cùng MayTrang tìm hiểu sự khác biệt để chọn đúng loại tụ...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="1"><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-hcsr04-arduino.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-06-28"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 28/06/2026</time>
+                <span class="post-card__tag">Dự án DIY &amp; Arduino</span>
+              </div>
+              <h3><a href="#">Hướng dẫn lắp mạch cảm biến siêu âm HC-SR04 với Arduino</a></h3>
+              <p>HC-SR04 là cảm biến khoảng cách phổ biến trong các dự án Arduino. Bài viết hướng dẫn đấu nối và đọc dữ liệu từ cảm biến từng bước...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="1"><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-diy-arduino.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-06-20"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 20/06/2026</time>
+                <span class="post-card__tag">Dự án DIY &amp; Arduino</span>
+              </div>
+              <h3><a href="#">5 dự án DIY Arduino cho người mới bắt đầu</a></h3>
+              <p>Mới học Arduino và chưa biết bắt đầu từ đâu? Đây là 5 dự án DIY đơn giản, dễ làm giúp bạn nắm chắc kiến thức nền tảng...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="1"><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-sua-mach-dut-day.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-06-12"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 12/06/2026</time>
+                <span class="post-card__tag">Bảo trì &amp; sửa chữa</span>
+              </div>
+              <h3><a href="#">Cách sửa chữa mạch điện bị đứt dây đơn giản tại nhà</a></h3>
+              <p>Dây điện bị đứt là sự cố thường gặp. Bài viết hướng dẫn cách kiểm tra, nối lại và cách điện an toàn ngay tại nhà...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="1"><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-bao-tri-mo-han.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-06-05"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 05/06/2026</time>
+                <span class="post-card__tag">Bảo trì &amp; sửa chữa</span>
+              </div>
+              <h3><a href="#">Khi nào cần thay thế mỏ hàn và cách bảo trì đúng cách</a></h3>
+              <p>Mỏ hàn dùng lâu sẽ giảm hiệu suất nếu không được bảo trì đúng cách. Đây là dấu hiệu cần thay thế và cách vệ sinh đầu mỏ hàn...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="1"><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-an-toan-dau-noi.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-05-28"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 28/05/2026</time>
+                <span class="post-card__tag">An toàn điện</span>
+              </div>
+              <h3><a href="#">Cách phòng tránh chập điện, ngắn mạch khi tự đấu nối</a></h3>
+              <p>Tự đấu nối điện tại nhà tiềm ẩn nhiều rủi ro nếu không cẩn thận. Bài viết chia sẻ cách phòng tránh chập điện và ngắn mạch an toàn...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="2" data-more hidden><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-cau-chi-an-toan.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-05-20"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 20/05/2026</time>
+                <span class="post-card__tag">An toàn điện</span>
+              </div>
+              <h3><a href="#">Dùng cầu chì đúng cách để tránh cháy nổ thiết bị điện</a></h3>
+              <p>Cầu chì là lớp bảo vệ quan trọng cho mọi thiết bị điện. Bài viết giải thích cách chọn và lắp cầu chì đúng cách để đảm bảo an toàn...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="2" data-more hidden><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-danh-gia-dt830b.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-05-12"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 12/05/2026</time>
+                <span class="post-card__tag">Sản phẩm &amp; đánh giá</span>
+              </div>
+              <h3><a href="#">Đánh giá đồng hồ đo điện vạn năng DT-830B có đáng mua?</a></h3>
+              <p>DT-830B là mẫu đồng hồ đo điện vạn năng giá rẻ được nhiều người mới học điện tử lựa chọn. Cùng xem đánh giá chi tiết ưu nhược điểm...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="2" data-more hidden><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-so-sanh-kim.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-05-05"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 05/05/2026</time>
+                <span class="post-card__tag">Sản phẩm &amp; đánh giá</span>
+              </div>
+              <h3><a href="#">So sánh kìm cắt dây điện và kìm đa năng: nên chọn loại nào?</a></h3>
+              <p>Kìm cắt dây điện và kìm đa năng đều là dụng cụ quen thuộc nhưng công dụng khác nhau. Bài viết giúp bạn chọn đúng loại kìm cần dùng...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="2" data-more hidden><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-khuyen-mai-thang.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-04-28"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 28/04/2026</time>
+                <span class="post-card__tag">Khuyến mãi / Thông báo</span>
+              </div>
+              <h3><a href="#">MayTrang khuyến mãi giảm giá 20% toàn bộ ốc vít inox tháng này</a></h3>
+              <p>MayTrang ưu đãi giảm giá 20% cho toàn bộ dòng ốc vít inox 304 trong tháng này. Nhanh tay đặt hàng để nhận mức giá tốt nhất...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        <div data-page-item="2" data-more hidden><article class="post-card">
+            <a class="post-card__media" href="#" tabindex="-1" aria-hidden="true">
+              <img src="../images/blog/blog-ra-mat-module-moi.jpg" alt="" loading="lazy" width="400" height="250" />
+            </a>
+            <div class="post-card__body">
+              <div class="post-card__meta">
+                <time datetime="2026-04-20"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> 20/04/2026</time>
+                <span class="post-card__tag">Tin tức MayTrang</span>
+              </div>
+              <h3><a href="#">MayTrang chính thức bổ sung danh mục module cảm biến mới</a></h3>
+              <p>MayTrang vừa bổ sung thêm nhiều module cảm biến và board mạch mới, đáp ứng tốt hơn nhu cầu học tập và làm dự án IoT của khách hàng...</p>
+              <a class="post-card__more" href="#">Đọc thêm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article></div>
+        </div>
+        <p data-empty hidden style="text-align:center;padding:3rem 0;color:rgb(var(--ink-soft))">Không tìm thấy bài viết phù hợp.</p>
+        
+      <nav class="pagination" aria-label="Phân trang" data-pagination>
+        <span class="disabled">&lt;</span>
+        <a href="#" data-page="1" class="is-current">1</a>
+        <a href="#" data-page="2">2</a>
+        <a href="#" data-page="next">&gt;</a>
+      </nav>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <img src="../images/logo-mark.svg" alt="" width="44" height="44" />
+            <span>MayTrang</span>
+          </div>
+          <p class="footer__about">Linh kiện điện tử và ốc vít, bu lông chính hãng, tư vấn kỹ thuật tận tâm và trải nghiệm mua sắm nhanh gọn.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" data-fill><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1-2.6-2.6c0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg></a>
+          </div>
+          <div class="footer__badges">
+            <img src="../images/dathongbaobocongthuong.webp" alt="Đã thông báo Bộ Công Thương" loading="lazy" width="126" height="48" />
+            <img src="../images/dmca_protected_16_120.png" alt="DMCA Protected" loading="lazy" width="120" height="16" />
+          </div>
+        </div>
+        
+        <div class="footer__col">
+          <h3>Về chúng tôi</h3>
+          <ul><li><a href="../about/">Giới thiệu</a></li><li><a href="#">Tuyển dụng</a></li><li><a href="../contact/">Liên hệ</a></li></ul>
+        </div>
+        
+        <div class="footer__col">
+          <h3>Hỗ trợ</h3>
+          <ul><li><a href="#">Hướng dẫn mua hàng</a></li><li><a href="#">Chính sách đổi trả</a></li><li><a href="#">FAQ</a></li></ul>
+        </div>
+        
+        <div class="footer__col">
+          <h3>Chính sách</h3>
+          <ul><li><a href="#">Bảo mật</a></li><li><a href="#">Thanh toán</a></li><li><a href="#">Giao hàng</a></li></ul>
+        </div>
+        
+        <div class="footer__col">
+          <h3>Kênh</h3>
+          <ul><li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li><li><a href="#">YouTube</a></li></ul>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2026 MayTrang. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="float-widget" aria-label="Liên hệ nhanh">
+    <a class="fw--zalo" href="#" target="_blank" rel="noopener" aria-label="Zalo"><span aria-hidden="true">Z</span></a>
+    <a class="fw--mess" href="#" target="_blank" rel="noopener" aria-label="Messenger"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></a>
+    <a class="fw--phone" href="tel:19002025" aria-label="Gọi điện"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+  </div>
+
+  <div class="modal" id="advisorModal" role="dialog" aria-modal="true" aria-labelledby="advisorTitle">
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-close-modal aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <div class="modal__art">
+        <img src="../images/modal-art.jpg" alt="" loading="lazy" width="420" height="420" />
+      </div>
+      <div class="modal__body">
+        <h2 id="advisorTitle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg> Nhận mã giảm giá 30.000đ</h2>
+        <p class="modal__lead">Chỉ mất <u>10 giây</u></p>
+        <ul class="modal__list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Áp dụng cho mọi đơn hàng</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Voucher <b>30.000đ</b></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Checklist chọn linh kiện miễn phí</li>
+        </ul>
+        <a class="modal__cta modal__cta--dark" href="#">Nhận mã giảm giá ngay 🎁 <span class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/products.js" defer></script>
+</body>
+</html>

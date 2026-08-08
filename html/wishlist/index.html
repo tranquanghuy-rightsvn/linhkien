@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sản phẩm yêu thích | MayTrang</title>
+  <link rel="icon" type="image/svg+xml" href="../images/logo-mark.svg" />
+  <link rel="stylesheet" href="../css/fonts.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/wishlist.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header__top">
+        <a class="brand" href="../index.html" aria-label="MayTrang — trang chủ">
+          <img src="../images/logo.svg" alt="MayTrang" width="100" height="60" />
+        </a>
+
+        <div class="header__search">
+          <form class="search-form" data-search-form action="../products/">
+        <div class="search-box">
+          <label class="sr-only" for="q-desktop">Tìm kiếm sản phẩm</label>
+          <input id="q-desktop" type="search" name="q" placeholder="Tìm ốc vít, linh kiện, module..." autocomplete="off" />
+          <button class="search-box__btn" type="submit" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+        </div></form>
+        </div>
+
+        <div class="header__actions">
+          <a class="action" href="tel:19002025">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Hotline</span>
+          </a>
+          <a class="action" href="../wishlist/">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span>Yêu thích</span>
+            <span class="action__badge" data-wish-count hidden>0</span>
+          </a>
+          <a class="action" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span>Giỏ hàng</span>
+          </a>
+          <a class="action" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Tài khoản</span>
+          </a>
+        </div>
+
+        <div class="header__mobile-spacer">
+          <a class="header__mobile-btn" href="../wishlist/" aria-label="Yêu thích"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></a>
+          <button class="header__mobile-btn" type="button" data-open-drawer aria-label="Mở menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <div class="nav-item"><a href="../index.html">Trang chủ</a></div>
+        <div class="nav-item has-dropdown">
+          <button type="button" aria-haspopup="true" aria-expanded="false">Sản phẩm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-dropdown"><a href="../products/">Tất cả sản phẩm</a><a href="../products/">Ốc vít & Bu lông</a><a href="../products/">Đai ốc & Vòng đệm</a><a href="../products/">Linh kiện điện tử cơ bản</a><a href="../products/">Cảm biến & Module</a><a href="../products/">Dây điện & Cáp kết nối</a><a href="../products/">Dụng cụ & Đồ nghề</a><a href="../products/">Khác</a></div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <button type="button" aria-haspopup="true" aria-expanded="false">Tin tức <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-dropdown"><a href="../tin-tuc/">Tất cả bài viết</a><a href="../tin-tuc/">Kiến thức linh kiện</a><a href="../tin-tuc/">Hướng dẫn chọn ốc vít</a><a href="../tin-tuc/">Dự án DIY & Arduino</a><a href="../tin-tuc/">Bảo trì & sửa chữa</a><a href="../tin-tuc/">An toàn điện</a><a href="../tin-tuc/">Sản phẩm & đánh giá</a><a href="../tin-tuc/">Khuyến mãi / Thông báo</a><a href="../tin-tuc/">Tin tức MayTrang</a></div>
+        </div>
+        <div class="nav-item"><a href="../#">Kiểm tra đơn hàng</a></div>
+        <div class="nav-item"><a href="../about/">Về chúng tôi</a></div>
+        <div class="nav-item"><a href="../contact/">Liên hệ</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer__scrim" data-close-drawer></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Menu">
+      <div class="mobile-drawer__head">
+        <img src="../images/logo.svg" alt="MayTrang" width="80" height="48" />
+        <button class="mobile-drawer__close" type="button" data-close-drawer aria-label="Đóng menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <form class="search-form" data-search-form action="../products/">
+        <div class="search-box">
+          <label class="sr-only" for="q-mobile">Tìm kiếm sản phẩm</label>
+          <input id="q-mobile" type="search" name="q" placeholder="Tìm ốc vít, linh kiện, module..." autocomplete="off" />
+          <button class="search-box__btn" type="submit" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+        </div></form>
+      <a class="m-link" href="../index.html">Trang chủ</a>
+      <details>
+        <summary>Sản phẩm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <a href="../products/">Tất cả sản phẩm</a><a href="../products/">Ốc vít & Bu lông</a><a href="../products/">Đai ốc & Vòng đệm</a><a href="../products/">Linh kiện điện tử cơ bản</a><a href="../products/">Cảm biến & Module</a><a href="../products/">Dây điện & Cáp kết nối</a><a href="../products/">Dụng cụ & Đồ nghề</a><a href="../products/">Khác</a>
+      </details>
+      <details>
+        <summary>Tin tức <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <a href="../tin-tuc/">Tất cả bài viết</a><a href="../tin-tuc/">Kiến thức linh kiện</a><a href="../tin-tuc/">Hướng dẫn chọn ốc vít</a><a href="../tin-tuc/">Dự án DIY & Arduino</a><a href="../tin-tuc/">Bảo trì & sửa chữa</a><a href="../tin-tuc/">An toàn điện</a><a href="../tin-tuc/">Sản phẩm & đánh giá</a><a href="../tin-tuc/">Khuyến mãi / Thông báo</a><a href="../tin-tuc/">Tin tức MayTrang</a>
+      </details>
+      <a class="m-link" href="#">Kiểm tra đơn hàng</a>
+      <a class="m-link" href="../about/">Về chúng tôi</a>
+      <a class="m-link" href="../contact/">Liên hệ</a>
+      <a class="m-link" href="../wishlist/">Yêu thích</a>
+    </div>
+  </div>
+
+  <div class="crumb-bar">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Trang chủ</a>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span>
+        <span aria-current="page">Sản phẩm yêu thích</span>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="wishlist-head">
+        <div>
+          <h1><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg> Sản phẩm yêu thích</h1>
+          <p>Quản lý các sản phẩm bạn đã lưu và quan tâm</p>
+        </div>
+        <span class="wishlist-count"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> <span data-wishlist-total>0 sản phẩm</span></span>
+      </div>
+
+      <div class="wishlist-grid product-grid" data-wishlist-grid hidden></div>
+
+      <div class="wishlist-empty" data-wishlist-empty>
+        <span class="wishlist-empty__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+        <h2>Danh sách yêu thích trống</h2>
+        <p>Bạn chưa thêm sản phẩm nào vào mục yêu thích. Hãy khám phá và lưu lại những sản phẩm ưng ý nhất!</p>
+        <a class="btn btn--dark btn--lg" href="../products/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> Khám phá sản phẩm ngay</a>
+      </div>
+    </div>
+  </main>
+
+  <script id="wishlist-data" type="application/json">[{"id":1,"n":"Bu lông lục giác inox 304 M6x30 - Hộp 50 cái","img":"../images/products/hex-bolt.jpg","cat":"Ốc vít","price":"45.000đ","oldPrice":"65.000đ","op":65000,"p":45000,"rating":"4.9","sold":426},{"id":2,"n":"Bu lông lục giác thép đen M8x40 - Hộp 20 cái","img":"../images/products/hex-bolt.jpg","cat":"Ốc vít","price":"38.000đ","oldPrice":null,"op":null,"p":38000,"rating":"4.5","sold":286},{"id":3,"n":"Bu lông lục giác inox 201 M5x20 - Hộp 100 cái","img":"../images/products/hex-bolt.jpg","cat":"Ốc vít","price":"52.000đ","oldPrice":null,"op":null,"p":52000,"rating":"5.0","sold":356},{"id":4,"n":"Vít gỗ đầu chìm 3x25mm - Hộp 200 cái","img":"../images/products/wood-screw.jpg","cat":"Ốc vít","price":"32.000đ","oldPrice":null,"op":null,"p":32000,"rating":"4.9","sold":315},{"id":5,"n":"Vít gỗ đầu bằng mạ vàng 4x40mm - Hộp 100 cái","img":"../images/products/wood-screw.jpg","cat":"Ốc vít","price":"41.000đ","oldPrice":"49.000đ","op":49000,"p":41000,"rating":"4.5","sold":322},{"id":6,"n":"Vít tự khoan đầu dù M4x25 - Hộp 100 cái","img":"../images/products/self-tapping-screw.jpg","cat":"Ốc vít","price":"41.000đ","oldPrice":null,"op":null,"p":41000,"rating":"5.0","sold":58},{"id":7,"n":"Vít bắn tôn đầu khoan 4.2x50mm - Hộp 100 cái","img":"../images/products/self-tapping-screw.jpg","cat":"Ốc vít","price":"58.000đ","oldPrice":null,"op":null,"p":58000,"rating":"4.9","sold":163},{"id":8,"n":"Vít tự khoan inox 304 M5x32 - Hộp 50 cái","img":"../images/products/self-tapping-screw.jpg","cat":"Ốc vít","price":"63.000đ","oldPrice":"72.000đ","op":72000,"p":63000,"rating":"5.0","sold":318},{"id":9,"n":"Vít máy đầu chìm phillips M3x16 - Hộp 100 cái","img":"../images/products/machine-screw.jpg","cat":"Ốc vít","price":"28.000đ","oldPrice":null,"op":null,"p":28000,"rating":"4.9","sold":201},{"id":10,"n":"Vít máy đầu tròn M4x20 - Hộp 100 cái","img":"../images/products/machine-screw.jpg","cat":"Ốc vít","price":"31.000đ","oldPrice":null,"op":null,"p":31000,"rating":"4.8","sold":453},{"id":11,"n":"Bu lông đầu tròn cổ vuông M8x50 - Hộp 20 cái","img":"../images/products/carriage-bolt.jpg","cat":"Ốc vít","price":"47.000đ","oldPrice":null,"op":null,"p":47000,"rating":"4.9","sold":274},{"id":12,"n":"Bu lông đầu tròn cổ vuông inox M10x60 - Hộp 10 cái","img":"../images/products/carriage-bolt.jpg","cat":"Ốc vít","price":"69.000đ","oldPrice":"79.000đ","op":79000,"p":69000,"rating":"4.8","sold":303},{"id":13,"n":"Ty ren inox 304 M8 - Thanh 1m","img":"../images/products/threaded-rod.jpg","cat":"Ốc vít","price":"55.000đ","oldPrice":null,"op":null,"p":55000,"rating":"4.7","sold":222},{"id":14,"n":"Ty ren thép mạ M10 - Thanh 1m","img":"../images/products/threaded-rod.jpg","cat":"Ốc vít","price":"39.000đ","oldPrice":null,"op":null,"p":39000,"rating":"4.8","sold":189},{"id":15,"n":"Ty ren inox 304 M6 - Thanh 1m","img":"../images/products/threaded-rod.jpg","cat":"Ốc vít","price":"42.000đ","oldPrice":null,"op":null,"p":42000,"rating":"4.6","sold":366},{"id":16,"n":"Đai ốc lục giác inox 304 M6 - Túi 100 cái","img":"../images/products/hex-nut.jpg","cat":"Đai ốc/Vòng đệm","price":"35.000đ","oldPrice":null,"op":null,"p":35000,"rating":"4.5","sold":431},{"id":17,"n":"Đai ốc lục giác thép đen M8 - Túi 50 cái","img":"../images/products/hex-nut.jpg","cat":"Đai ốc/Vòng đệm","price":"29.000đ","oldPrice":null,"op":null,"p":29000,"rating":"4.6","sold":65},{"id":18,"n":"Đai ốc lục giác inox 201 M5 - Túi 100 cái","img":"../images/products/hex-nut.jpg","cat":"Đai ốc/Vòng đệm","price":"33.000đ","oldPrice":"39.000đ","op":39000,"p":33000,"rating":"5.0","sold":388},{"id":19,"n":"Vòng đệm phẳng inox 304 M6 - Túi 100 cái","img":"../images/products/flat-washer.jpg","cat":"Đai ốc/Vòng đệm","price":"27.000đ","oldPrice":null,"op":null,"p":27000,"rating":"4.8","sold":120},{"id":20,"n":"Vòng đệm phẳng thép mạ M8 - Túi 100 cái","img":"../images/products/flat-washer.jpg","cat":"Đai ốc/Vòng đệm","price":"24.000đ","oldPrice":null,"op":null,"p":24000,"rating":"4.9","sold":381},{"id":21,"n":"Vòng đệm phẳng inox 304 M10 - Túi 50 cái","img":"../images/products/flat-washer.jpg","cat":"Đai ốc/Vòng đệm","price":"31.000đ","oldPrice":null,"op":null,"p":31000,"rating":"4.7","sold":371},{"id":22,"n":"Vòng đệm vênh (long đền vênh) M6 - Túi 100 cái","img":"../images/products/lock-washer.jpg","cat":"Đai ốc/Vòng đệm","price":"26.000đ","oldPrice":null,"op":null,"p":26000,"rating":"4.6","sold":249},{"id":23,"n":"Vòng đệm vênh inox 304 M8 - Túi 50 cái","img":"../images/products/lock-washer.jpg","cat":"Đai ốc/Vòng đệm","price":"30.000đ","oldPrice":"34.000đ","op":34000,"p":30000,"rating":"4.6","sold":177},{"id":24,"n":"Điện trở 1/4W 220Ω - Túi 100 chiếc","img":"../images/products/resistor.jpg","cat":"Linh kiện","price":"15.000đ","oldPrice":null,"op":null,"p":15000,"rating":"5.0","sold":313},{"id":25,"n":"Điện trở 1/4W 1KΩ - Túi 100 chiếc","img":"../images/products/resistor.jpg","cat":"Linh kiện","price":"15.000đ","oldPrice":null,"op":null,"p":15000,"rating":"4.8","sold":339},{"id":26,"n":"Điện trở 1/2W 10KΩ - Túi 50 chiếc","img":"../images/products/resistor.jpg","cat":"Linh kiện","price":"18.000đ","oldPrice":null,"op":null,"p":18000,"rating":"4.8","sold":413},{"id":27,"n":"Bộ điện trở 1/4W đủ giá trị - 600 chiếc (30 loại)","img":"../images/products/resistor-assort.jpg","cat":"Linh kiện","price":"65.000đ","oldPrice":"79.000đ","op":79000,"p":65000,"rating":"4.6","sold":216},{"id":28,"n":"Bộ điện trở 1/2W đủ giá trị - 300 chiếc (30 loại)","img":"../images/products/resistor-assort.jpg","cat":"Linh kiện","price":"58.000đ","oldPrice":null,"op":null,"p":58000,"rating":"5.0","sold":388},{"id":29,"n":"Tụ gốm 104 50V - Túi 50 chiếc","img":"../images/products/ceramic-capacitor.jpg","cat":"Linh kiện","price":"16.000đ","oldPrice":null,"op":null,"p":16000,"rating":"5.0","sold":128},{"id":30,"n":"Tụ gốm 100nF 50V - Túi 100 chiếc","img":"../images/products/ceramic-capacitor.jpg","cat":"Linh kiện","price":"22.000đ","oldPrice":null,"op":null,"p":22000,"rating":"4.8","sold":78},{"id":31,"n":"Bộ tụ gốm đủ giá trị - 300 chiếc (30 loại)","img":"../images/products/ceramic-capacitor.jpg","cat":"Linh kiện","price":"69.000đ","oldPrice":null,"op":null,"p":69000,"rating":"4.6","sold":397},{"id":32,"n":"Tụ hóa 100uF 25V - Túi 20 chiếc","img":"../images/products/electrolytic-capacitor.jpg","cat":"Linh kiện","price":"19.000đ","oldPrice":null,"op":null,"p":19000,"rating":"4.6","sold":284},{"id":33,"n":"Tụ hóa 1000uF 16V - Túi 10 chiếc","img":"../images/products/electrolytic-capacitor.jpg","cat":"Linh kiện","price":"24.000đ","oldPrice":"28.000đ","op":28000,"p":24000,"rating":"4.9","sold":381},{"id":34,"n":"Bộ tụ hóa đủ giá trị - 120 chiếc (24 loại)","img":"../images/products/electrolytic-capacitor.jpg","cat":"Linh kiện","price":"89.000đ","oldPrice":null,"op":null,"p":89000,"rating":"4.7","sold":366},{"id":35,"n":"Diode 1N4007 - Túi 100 chiếc","img":"../images/products/diode.jpg","cat":"Linh kiện","price":"21.000đ","oldPrice":null,"op":null,"p":21000,"rating":"4.7","sold":400},{"id":36,"n":"Diode zener 5V1 1N4733 - Túi 50 chiếc","img":"../images/products/diode.jpg","cat":"Linh kiện","price":"23.000đ","oldPrice":null,"op":null,"p":23000,"rating":"5.0","sold":163},{"id":37,"n":"LED 5mm đỏ/xanh/vàng - Túi 100 chiếc","img":"../images/products/led-assorted.jpg","cat":"Linh kiện","price":"28.000đ","oldPrice":null,"op":null,"p":28000,"rating":"4.7","sold":295},{"id":38,"n":"LED siêu sáng 3mm trắng - Túi 100 chiếc","img":"../images/products/led-assorted.jpg","cat":"Linh kiện","price":"32.000đ","oldPrice":null,"op":null,"p":32000,"rating":"4.7","sold":476},{"id":39,"n":"LED thu phát hồng ngoại - Cặp 10 chiếc","img":"../images/products/led-assorted.jpg","cat":"Linh kiện","price":"15.000đ","oldPrice":null,"op":null,"p":15000,"rating":"5.0","sold":386},{"id":40,"n":"Transistor NPN C1815 - Túi 20 chiếc","img":"../images/products/transistor.jpg","cat":"Linh kiện","price":"18.000đ","oldPrice":null,"op":null,"p":18000,"rating":"4.8","sold":184},{"id":41,"n":"Transistor PNP A1015 - Túi 20 chiếc","img":"../images/products/transistor.jpg","cat":"Linh kiện","price":"18.000đ","oldPrice":null,"op":null,"p":18000,"rating":"4.7","sold":31},{"id":42,"n":"Bộ transistor thông dụng - 100 chiếc (10 loại)","img":"../images/products/transistor.jpg","cat":"Linh kiện","price":"55.000đ","oldPrice":"65.000đ","op":65000,"p":55000,"rating":"5.0","sold":88},{"id":43,"n":"IC ổn áp 7805 - Túi 10 chiếc","img":"../images/products/ic-chip.jpg","cat":"Linh kiện","price":"25.000đ","oldPrice":null,"op":null,"p":25000,"rating":"4.7","sold":33},{"id":44,"n":"IC 555 Timer - Túi 10 chiếc","img":"../images/products/ic-chip.jpg","cat":"Linh kiện","price":"27.000đ","oldPrice":null,"op":null,"p":27000,"rating":"4.6","sold":27},{"id":45,"n":"Arduino Uno R3 CH340 tương thích","img":"../images/products/arduino-uno.jpg","cat":"Module/Cảm biến","price":"145.000đ","oldPrice":"165.000đ","op":165000,"p":145000,"rating":"4.9","sold":230},{"id":46,"n":"Arduino Nano V3.0 tương thích","img":"../images/products/arduino-uno.jpg","cat":"Module/Cảm biến","price":"95.000đ","oldPrice":null,"op":null,"p":95000,"rating":"4.6","sold":323},{"id":47,"n":"Arduino Mega 2560 tương thích","img":"../images/products/arduino-uno.jpg","cat":"Module/Cảm biến","price":"235.000đ","oldPrice":null,"op":null,"p":235000,"rating":"4.6","sold":464},{"id":48,"n":"Module ESP32 DevKit V1 WiFi + Bluetooth","img":"../images/products/esp32.jpg","cat":"Module/Cảm biến","price":"115.000đ","oldPrice":"135.000đ","op":135000,"p":115000,"rating":"4.8","sold":333},{"id":49,"n":"Module ESP8266 NodeMCU V3","img":"../images/products/esp32.jpg","cat":"Module/Cảm biến","price":"68.000đ","oldPrice":null,"op":null,"p":68000,"rating":"4.5","sold":91},{"id":50,"n":"Raspberry Pi 4 Model B 4GB (hàng like new)","img":"../images/products/raspberry-pi.jpg","cat":"Module/Cảm biến","price":"1.690.000đ","oldPrice":null,"op":null,"p":1690000,"rating":"4.9","sold":379},{"id":51,"n":"Raspberry Pi Pico","img":"../images/products/raspberry-pi.jpg","cat":"Module/Cảm biến","price":"89.000đ","oldPrice":null,"op":null,"p":89000,"rating":"4.6","sold":396},{"id":52,"n":"Breadboard test mạch 830 lỗ","img":"../images/products/breadboard.jpg","cat":"Module/Cảm biến","price":"35.000đ","oldPrice":null,"op":null,"p":35000,"rating":"4.9","sold":301},{"id":53,"n":"Bộ dây jumper đực-đực 40 sợi 20cm","img":"../images/products/breadboard.jpg","cat":"Module/Cảm biến","price":"18.000đ","oldPrice":null,"op":null,"p":18000,"rating":"4.7","sold":255},{"id":54,"n":"Bộ dây jumper đực-cái 40 sợi 20cm","img":"../images/products/breadboard.jpg","cat":"Module/Cảm biến","price":"19.000đ","oldPrice":null,"op":null,"p":19000,"rating":"5.0","sold":418},{"id":55,"n":"Module cảm biến nhiệt độ độ ẩm DHT11","img":"../images/products/dht22-sensor.jpg","cat":"Module/Cảm biến","price":"32.000đ","oldPrice":null,"op":null,"p":32000,"rating":"4.7","sold":470},{"id":56,"n":"Module cảm biến nhiệt độ độ ẩm DHT22","img":"../images/products/dht22-sensor.jpg","cat":"Module/Cảm biến","price":"65.000đ","oldPrice":"75.000đ","op":75000,"p":65000,"rating":"4.5","sold":90},{"id":57,"n":"Module cảm biến siêu âm HC-SR04","img":"../images/products/hcsr04-sensor.jpg","cat":"Module/Cảm biến","price":"28.000đ","oldPrice":null,"op":null,"p":28000,"rating":"4.7","sold":401},{"id":58,"n":"Module cảm biến hồng ngoại tránh vật cản","img":"../images/products/hcsr04-sensor.jpg","cat":"Module/Cảm biến","price":"19.000đ","oldPrice":null,"op":null,"p":19000,"rating":"4.9","sold":119},{"id":59,"n":"Module relay 5V 1 kênh","img":"../images/products/relay-module.jpg","cat":"Module/Cảm biến","price":"22.000đ","oldPrice":null,"op":null,"p":22000,"rating":"4.8","sold":367},{"id":60,"n":"Module relay 5V 4 kênh","img":"../images/products/relay-module.jpg","cat":"Module/Cảm biến","price":"55.000đ","oldPrice":null,"op":null,"p":55000,"rating":"5.0","sold":343},{"id":61,"n":"Module relay 5V 8 kênh","img":"../images/products/relay-module.jpg","cat":"Module/Cảm biến","price":"89.000đ","oldPrice":"99.000đ","op":99000,"p":89000,"rating":"4.6","sold":208},{"id":62,"n":"Động cơ servo SG90 9g","img":"../images/products/servo-motor.jpg","cat":"Module/Cảm biến","price":"35.000đ","oldPrice":null,"op":null,"p":35000,"rating":"5.0","sold":122},{"id":63,"n":"Động cơ servo MG996R 55g","img":"../images/products/servo-motor.jpg","cat":"Module/Cảm biến","price":"95.000đ","oldPrice":null,"op":null,"p":95000,"rating":"4.6","sold":245},{"id":64,"n":"Động cơ bước 28BYJ-48 kèm driver ULN2003","img":"../images/products/stepper-motor.jpg","cat":"Module/Cảm biến","price":"42.000đ","oldPrice":null,"op":null,"p":42000,"rating":"4.8","sold":257},{"id":65,"n":"Cáp USB-A to Micro USB 1m","img":"../images/products/usb-cable.jpg","cat":"Dây/Cáp","price":"25.000đ","oldPrice":null,"op":null,"p":25000,"rating":"4.6","sold":318},{"id":66,"n":"Cáp USB-A to Type-C 1m","img":"../images/products/usb-cable.jpg","cat":"Dây/Cáp","price":"29.000đ","oldPrice":null,"op":null,"p":29000,"rating":"4.8","sold":108},{"id":67,"n":"Cáp nạp Arduino USB-B 1m","img":"../images/products/usb-cable.jpg","cat":"Dây/Cáp","price":"32.000đ","oldPrice":null,"op":null,"p":32000,"rating":"4.9","sold":267},{"id":68,"n":"Dây điện đơn lõi đồng 0.5mm - Cuộn 10m (đỏ)","img":"../images/products/wire-spool.jpg","cat":"Dây/Cáp","price":"45.000đ","oldPrice":null,"op":null,"p":45000,"rating":"4.8","sold":474},{"id":69,"n":"Dây điện đơn lõi đồng 0.5mm - Cuộn 10m (đen)","img":"../images/products/wire-spool.jpg","cat":"Dây/Cáp","price":"45.000đ","oldPrice":null,"op":null,"p":45000,"rating":"4.9","sold":411},{"id":70,"n":"Dây cáp điện mềm 2 lõi 0.75mm - Cuộn 5m","img":"../images/products/wire-spool.jpg","cat":"Dây/Cáp","price":"62.000đ","oldPrice":"69.000đ","op":69000,"p":62000,"rating":"4.5","sold":236},{"id":71,"n":"Bộ ống co nhiệt đa kích cỡ - 100 chiếc","img":"../images/products/heat-shrink.jpg","cat":"Dây/Cáp","price":"39.000đ","oldPrice":null,"op":null,"p":39000,"rating":"4.8","sold":110},{"id":72,"n":"Ống co nhiệt 3mm - Cuộn 5m","img":"../images/products/heat-shrink.jpg","cat":"Dây/Cáp","price":"15.000đ","oldPrice":null,"op":null,"p":15000,"rating":"5.0","sold":193},{"id":73,"n":"Mỏ hàn xung 60W kèm giá đỡ","img":"../images/products/soldering-iron.jpg","cat":"Dụng cụ","price":"89.000đ","oldPrice":"105.000đ","op":105000,"p":89000,"rating":"4.6","sold":165},{"id":74,"n":"Máy hàn khò nhiệt kèm mỏ hàn 2 trong 1","img":"../images/products/soldering-iron.jpg","cat":"Dụng cụ","price":"385.000đ","oldPrice":null,"op":null,"p":385000,"rating":"4.9","sold":185},{"id":75,"n":"Súng hàn thiếc 40W","img":"../images/products/soldering-iron.jpg","cat":"Dụng cụ","price":"75.000đ","oldPrice":null,"op":null,"p":75000,"rating":"5.0","sold":416},{"id":76,"n":"Đồng hồ đo điện vạn năng DT-830B","img":"../images/products/multimeter.jpg","cat":"Dụng cụ","price":"65.000đ","oldPrice":null,"op":null,"p":65000,"rating":"4.6","sold":54},{"id":77,"n":"Đồng hồ đo điện hiện số DT-9205A","img":"../images/products/multimeter.jpg","cat":"Dụng cụ","price":"145.000đ","oldPrice":"165.000đ","op":165000,"p":145000,"rating":"4.9","sold":221},{"id":78,"n":"Bộ tuốc nơ vít đa năng 32 trong 1","img":"../images/products/screwdriver-set.jpg","cat":"Dụng cụ","price":"95.000đ","oldPrice":null,"op":null,"p":95000,"rating":"5.0","sold":118},{"id":79,"n":"Bộ tuốc nơ vít từ tính 6 cây","img":"../images/products/screwdriver-set.jpg","cat":"Dụng cụ","price":"55.000đ","oldPrice":null,"op":null,"p":55000,"rating":"4.6","sold":383},{"id":80,"n":"Kìm cắt dây điện đa năng","img":"../images/products/wire-cutter.jpg","cat":"Dụng cụ","price":"68.000đ","oldPrice":null,"op":null,"p":68000,"rating":"4.8","sold":217},{"id":81,"n":"Kìm tuốt dây điện tự động","img":"../images/products/wire-cutter.jpg","cat":"Dụng cụ","price":"82.000đ","oldPrice":null,"op":null,"p":82000,"rating":"4.9","sold":260},{"id":82,"n":"Kìm bấm cos đầu dây","img":"../images/products/wire-cutter.jpg","cat":"Dụng cụ","price":"115.000đ","oldPrice":"129.000đ","op":129000,"p":115000,"rating":"5.0","sold":192},{"id":83,"n":"Hộp đồ nghề đa năng 46 chi tiết","img":"../images/products/toolbox.jpg","cat":"Dụng cụ","price":"245.000đ","oldPrice":null,"op":null,"p":245000,"rating":"4.7","sold":173},{"id":84,"n":"Túi đựng dụng cụ sửa chữa đa năng","img":"../images/products/toolbox.jpg","cat":"Dụng cụ","price":"89.000đ","oldPrice":null,"op":null,"p":89000,"rating":"4.8","sold":363},{"id":85,"n":"Mạch PCB đồng trần 5x7cm - Túi 5 tấm","img":"../images/products/pcb-board.jpg","cat":"Khác","price":"22.000đ","oldPrice":null,"op":null,"p":22000,"rating":"4.9","sold":442},{"id":86,"n":"Mạch test board (breadboard cố định) 5x7cm - Túi 5 tấm","img":"../images/products/pcb-board.jpg","cat":"Khác","price":"26.000đ","oldPrice":null,"op":null,"p":26000,"rating":"4.6","sold":89},{"id":87,"n":"Nguồn adapter 5V 2A đầu USB","img":"../images/products/power-adapter.jpg","cat":"Khác","price":"45.000đ","oldPrice":null,"op":null,"p":45000,"rating":"4.6","sold":426},{"id":88,"n":"Nguồn adapter 12V 1A chân tròn","img":"../images/products/power-adapter.jpg","cat":"Khác","price":"55.000đ","oldPrice":"62.000đ","op":62000,"p":55000,"rating":"4.7","sold":170},{"id":89,"n":"Hộp đựng linh kiện 24 ngăn có nắp","img":"../images/products/parts-bins.jpg","cat":"Khác","price":"65.000đ","oldPrice":null,"op":null,"p":65000,"rating":"4.9","sold":445},{"id":90,"n":"Tủ đựng linh kiện mini 15 khay","img":"../images/products/parts-bins.jpg","cat":"Khác","price":"145.000đ","oldPrice":null,"op":null,"p":145000,"rating":"5.0","sold":448}]</script>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <img src="../images/logo-mark.svg" alt="" width="44" height="44" />
+            <span>MayTrang</span>
+          </div>
+          <p class="footer__about">Linh kiện điện tử và ốc vít, bu lông chính hãng, tư vấn kỹ thuật tận tâm và trải nghiệm mua sắm nhanh gọn.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" data-fill><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1-2.6-2.6c0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg></a>
+          </div>
+          <div class="footer__badges">
+            <img src="../images/dathongbaobocongthuong.webp" alt="Đã thông báo Bộ Công Thương" loading="lazy" width="126" height="48" />
+            <img src="../images/dmca_protected_16_120.png" alt="DMCA Protected" loading="lazy" width="120" height="16" />
+          </div>
+        </div>
+        
+        <div class="footer__col">
+          <h3>Về chúng tôi</h3>
+          <ul><li><a href="../about/">Giới thiệu</a></li><li><a href="#">Tuyển dụng</a></li><li><a href="../contact/">Liên hệ</a></li></ul>
+        </div>
+        
+        <div class="footer__col">
+          <h3>Hỗ trợ</h3>
+          <ul><li><a href="#">Hướng dẫn mua hàng</a></li><li><a href="#">Chính sách đổi trả</a></li><li><a href="#">FAQ</a></li></ul>
+        </div>
+        
+        <div class="footer__col">
+          <h3>Chính sách</h3>
+          <ul><li><a href="#">Bảo mật</a></li><li><a href="#">Thanh toán</a></li><li><a href="#">Giao hàng</a></li></ul>
+        </div>
+        
+        <div class="footer__col">
+          <h3>Kênh</h3>
+          <ul><li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li><li><a href="#">YouTube</a></li></ul>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2026 MayTrang. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="float-widget" aria-label="Liên hệ nhanh">
+    <a class="fw--zalo" href="#" target="_blank" rel="noopener" aria-label="Zalo"><span aria-hidden="true">Z</span></a>
+    <a class="fw--mess" href="#" target="_blank" rel="noopener" aria-label="Messenger"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></a>
+    <a class="fw--phone" href="tel:19002025" aria-label="Gọi điện"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+  </div>
+
+  <div class="modal" id="advisorModal" role="dialog" aria-modal="true" aria-labelledby="advisorTitle">
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-close-modal aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <div class="modal__art">
+        <img src="../images/modal-art.jpg" alt="" loading="lazy" width="420" height="420" />
+      </div>
+      <div class="modal__body">
+        <h2 id="advisorTitle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg> Nhận mã giảm giá 30.000đ</h2>
+        <p class="modal__lead">Chỉ mất <u>10 giây</u></p>
+        <ul class="modal__list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Áp dụng cho mọi đơn hàng</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Voucher <b>30.000đ</b></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Checklist chọn linh kiện miễn phí</li>
+        </ul>
+        <a class="modal__cta modal__cta--dark" href="#">Nhận mã giảm giá ngay 🎁 <span class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/wishlist.js" defer></script>
+</body>
+</html>
